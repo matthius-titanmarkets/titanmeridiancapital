@@ -1,24 +1,322 @@
 {
-  "generated_at": "2026-12-07T20:02:29.469220Z",
+  "generated_at": "2026-12-08T06:50:19.212625Z",
   "mode": "live",
   "errors": [],
   "items": [
     {
+      "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
+      "published": "2026-12-08T06:31:53Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/08/bitcoin-quantum-security-etf-outflows.html",
+      "published": "2026-12-08T06:00:01Z",
+      "tags": [
+        "crypto"
+      ]
+    },
+    {
+      "title": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
+      "published": "2026-12-08T04:48:03Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "investingLive Asia-Pacific market news: Asian stocks shake off early tech jitters",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asian-stocks-shake-off-early-tech-jitters/",
+      "published": "2026-12-08T04:23:41Z",
+      "tags": [
+        "equities"
+      ]
+    },
+    {
+      "title": "China\u2019s November import growth hit five-year high, outpacing exports for second month",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
+      "published": "2026-12-08T04:22:53Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
+      "published": "2026-12-08T04:08:35Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Australia charges man who allegedly hired private investigator to spy for China",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html",
+      "published": "2026-12-08T04:02:20Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "China's exports rise 30% in November as imports surge 42% and crude buying jumps",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/china-s-exports-rise-30-in-november-as-imports-surge-42-and-crude-buying-jumps/",
+      "published": "2026-12-08T03:09:43Z",
+      "tags": [
+        "commodities"
+      ]
+    },
+    {
+      "title": "U.S. State Department payment system hacked, shut down: NBC",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
+      "published": "2026-12-08T02:33:29Z",
+      "tags": [
+        "equities"
+      ]
+    },
+    {
+      "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
+      "published": "2026-12-08T02:14:58Z",
+      "tags": [
+        "crypto"
+      ]
+    },
+    {
+      "title": "CNBC's The China Connection newsletter: The rising dilemma for global companies",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/07/china-business-dilemma-global-companies.html",
+      "published": "2026-12-08T01:46:07Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Trump defends planned use of TikTok settlement funds to build triumphal arch in Washington",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
+      "published": "2026-12-08T01:12:37Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "China expands space diplomacy with first foreign astronaut mission into orbit. The Moon could be next",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/08/china-us-space-diplomacy-moon.html",
+      "published": "2026-12-08T00:55:47Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "How Apple\u2019s stock earned the title of \u2018super\u2019 staple within your portfolio, according to an analyst",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
+      "published": "2026-12-08T00:38:00Z",
+      "tags": [
+        "equities"
+      ]
+    },
+    {
+      "title": "Japan Q3 GDP revised to -0.8% annualised as exports drag, but BOJ hike stays on track",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/japan-q3-gdp-revised-to-0-8-annualised-as-exports-drag-but-boj-hike-stays-on-track/",
+      "published": "2026-12-08T00:30:21Z",
+      "tags": [
+        "macro"
+      ]
+    },
+    {
+      "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
+      "published": "2026-12-08T00:27:00Z",
+      "tags": [
+        "equities"
+      ]
+    },
+    {
+      "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
+      "published": "2026-12-08T00:07:59Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "UK card spending rises 2.6% in November but trails 3.6% inflation as shoppers retreat",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/uk-card-spending-rises-2-6-in-november-but-trails-3-6-inflation-as-shoppers-retreat/",
+      "published": "2026-12-08T00:07:45Z",
+      "tags": [
+        "macro"
+      ]
+    },
+    {
+      "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
+      "published": "2026-12-08T00:00:31Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Japan real wage growth slows to 9-month low of 0.9% as inflation picks up before BOJ",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/japan-real-wage-growth-slows-to-9-month-low-of-0-9-as-inflation-picks-up-before-boj/",
+      "published": "2026-12-07T23:55:11Z",
+      "tags": [
+        "macro"
+      ]
+    },
+    {
+      "title": "Uncle Nearest whiskey founders charged in $250 million fraud",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
+      "published": "2026-12-07T23:43:32Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. How can we get justice?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+      "published": "2026-12-07T23:15:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Bitcoin is bottoming. Here's how Mike Khouw is playing it",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/07/bitcoin-is-bottoming-heres-how-mike-khouw-is-playing-it.html",
+      "published": "2026-12-07T22:19:46Z",
+      "tags": [
+        "crypto"
+      ]
+    },
+    {
+      "title": "Bitcoin\u2019s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
+      "published": "2026-12-07T21:51:00Z",
+      "tags": [
+        "crypto"
+      ]
+    },
+    {
+      "title": "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "published": "2026-12-07T21:45:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+      "published": "2026-12-07T21:44:32Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Micron is \u2018the canary in the AI coal mine,\u2019 raising the stakes for next week\u2019s earnings",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
+      "published": "2026-12-07T21:30:00Z",
+      "tags": [
+        "equities"
+      ]
+    },
+    {
+      "title": "Lilly\u2019s newest weight-loss shot helped patients lose more weight than Zepbound",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories",
+      "published": "2026-12-07T21:27:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
       "title": "New conditions, less frequent doses: Eli Lilly CEO tells CNBC how the drugmaker plans to build on rapid growth",
       "source": "CNBC Markets",
       "url": "https://www.cnbc.com/2026/12/07/eli-lilly-monthly-obesity-drug-brenipatide.html",
-      "published": "2026-12-07T19:57:51Z",
+      "published": "2026-12-07T21:25:21Z",
       "tags": [
         "wire"
+      ]
+    },
+    {
+      "title": "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories",
+      "published": "2026-12-07T21:24:00Z",
+      "tags": [
+        "equities"
+      ]
+    },
+    {
+      "title": "Tesla\u2019s stock slides as SpaceX merger talks are called off, but one analyst sees a \u2018silver lining\u2019",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
+      "published": "2026-12-07T21:20:00Z",
+      "tags": [
+        "commodities",
+        "equities"
       ]
     },
     {
       "title": "Why Meta\u2019s stock is bucking the tech sector\u2019s weakness and charming investors",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c?mod=mw_rss_topstories",
-      "published": "2026-12-07T19:55:00Z",
+      "published": "2026-12-07T21:18:00Z",
       "tags": [
         "equities"
+      ]
+    },
+    {
+      "title": "investingLive Americas market news wrap: Tesla shares sink after SpaceX merger falls apart",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/investinglive-americas-market-news-wrap-tesla-shares-sink-after-spacex-merger-falls-apart/",
+      "published": "2026-12-07T21:11:47Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+      "published": "2026-12-07T20:42:19Z",
+      "tags": [
+        "macro"
+      ]
+    },
+    {
+      "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+      "published": "2026-12-07T20:14:20Z",
+      "tags": [
+        "wire"
       ]
     },
     {
@@ -40,33 +338,6 @@
       ]
     },
     {
-      "title": "Bitcoin is bottoming. Here's how Mike Khouw is playing it",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/07/bitcoin-is-bottoming-heres-how-mike-khouw-is-playing-it.html",
-      "published": "2026-12-07T19:44:55Z",
-      "tags": [
-        "crypto"
-      ]
-    },
-    {
-      "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
-      "published": "2026-12-07T19:41:33Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
-      "published": "2026-12-07T19:37:27Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
       "title": "Kalshi traders caught holding \u2018worthless\u2019 Tesla-SpaceX merger tickets after deal talks fail",
       "source": "CNBC Markets",
       "url": "https://www.cnbc.com/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html",
@@ -85,284 +356,12 @@
       ]
     },
     {
-      "title": "Two reasons CoreWeave and other neocloud stocks are falling on Monday",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories",
-      "published": "2026-12-07T19:25:00Z",
-      "tags": [
-        "equities"
-      ]
-    },
-    {
-      "title": "Watch out: That letter warning you\u2019re about to lose Medicare coverage may not be a scam",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/watch-out-that-letter-warning-youre-about-to-lose-medicare-coverage-may-not-be-a-scam-ddfad3f0?mod=mw_rss_topstories",
-      "published": "2026-12-07T19:23:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "SpaceX and Tesla terminate merger talks after valuation clash",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-      "published": "2026-12-07T19:17:18Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
       "title": "The Fed is likely to raise interest rates on Dec. 9 \u2014 here's what that means for borrowers",
       "source": "CNBC Markets",
       "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
       "published": "2026-12-07T18:39:32Z",
       "tags": [
         "macro"
-      ]
-    },
-    {
-      "title": "\u2018He wants to play golf\u2019: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-      "published": "2026-12-07T18:30:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Uncle Nearest whiskey founders charged in $250M fraud",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
-      "published": "2026-12-07T18:28:22Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Tesla\u2019s stock slides as SpaceX merger talks are called off, but one analyst sees a \u2018silver lining\u2019",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
-      "published": "2026-12-07T18:21:00Z",
-      "tags": [
-        "commodities",
-        "equities"
-      ]
-    },
-    {
-      "title": "How Apple\u2019s stock earned the title of \u2018super\u2019 staple within your portfolio, according to an analyst",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
-      "published": "2026-12-07T17:34:00Z",
-      "tags": [
-        "equities"
-      ]
-    },
-    {
-      "title": "My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-      "published": "2026-12-07T17:30:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
-      "published": "2026-12-07T17:25:28Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "New York Times to acquire film review platform Letterboxd",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
-      "published": "2026-12-07T17:15:51Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
-      "published": "2026-12-07T17:00:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
-      "published": "2026-12-07T16:36:35Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-      "published": "2026-12-07T16:15:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Will the U.S. government shut down this week? Here are the odds.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/will-the-u-s-government-shut-down-this-week-here-are-the-odds-6321c331?mod=mw_rss_topstories",
-      "published": "2026-12-07T16:14:00Z",
-      "tags": [
-        "equities"
-      ]
-    },
-    {
-      "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
-      "published": "2026-12-07T16:12:59Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "NY Fed survey: One-year inflation expectations slide to 3.5% from 3.9%",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/ny-fed-survey-one-year-inflation-expectations-slide-to-3-5-from-3-9/",
-      "published": "2026-12-07T16:03:22Z",
-      "tags": [
-        "macro"
-      ]
-    },
-    {
-      "title": "DOJ investigates Alice Huang over potential foreign agent violations, CBS says",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html",
-      "published": "2026-12-07T16:00:18Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html",
-      "published": "2026-12-07T15:55:38Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Michael Jordan donates $20 million to NBA Players Legacy Fund",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/07/michael-jordan-donates-20-million-to-nba-players-legacy-fund-.html",
-      "published": "2026-12-07T15:52:45Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "New York City Council to consider prediction market bills at Dec. 14 hearing",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/07/prediction-markets-regulation-kalshi.html",
-      "published": "2026-12-07T15:32:15Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
-      "published": "2026-12-07T14:51:53Z",
-      "tags": [
-        "equities"
-      ]
-    },
-    {
-      "title": "Use Warren Buffett\u2019s powerful trick to explain complex ideas and project confidence, says expert",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/make-it/2026/12/07/warren-buffett-object-lesson-communication.html",
-      "published": "2026-12-07T14:34:01Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
-      "published": "2026-12-07T14:09:44Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
-      "published": "2026-12-07T13:32:35Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
-      "published": "2026-12-07T13:20:35Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "In a slow job market, here's how volunteering can help you explore a new career",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/07/volunteer-consulting-career-change.html",
-      "published": "2026-12-07T13:15:01Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "investingLive European markets wrap: Dollar retreats but equities find little comfort",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/investinglive-european-markets-wrap-dollar-retreats-but-equities-find-little-comfort/",
-      "published": "2026-12-07T12:33:49Z",
-      "tags": [
-        "fx",
-        "equities"
-      ]
-    },
-    {
-      "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
-      "published": "2026-12-07T11:30:01Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
-      "published": "2026-12-07T11:01:00Z",
-      "tags": [
-        "fx"
-      ]
-    },
-    {
-      "title": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is \u2018near the bottom\u2019",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html",
-      "published": "2026-12-07T10:25:36Z",
-      "tags": [
-        "crypto"
       ]
     }
   ]
