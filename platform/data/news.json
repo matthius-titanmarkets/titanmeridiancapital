@@ -1,366 +1,364 @@
 {
-  "generated_at": "2026-12-12T08:35:24.006656Z",
+  "generated_at": "2026-12-14T12:31:14.472813Z",
   "mode": "live",
   "errors": [],
   "items": [
     {
-      "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
-      "published": "2026-12-12T06:00:01Z",
-      "tags": [
-        "fx"
-      ]
-    },
-    {
-      "title": "A pro-business mayor is shaking up France\u2019s presidential race",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
-      "published": "2026-12-12T06:00:01Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "My brother stole $550,000 from our dying mother in hospital \u2014 right in front of me. Don\u2019t let this happen to you.",
+      "title": "Stocks are off to their worst December start since 2018. Now comes Oracle.",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-      "published": "2026-12-12T02:30:00Z",
+      "url": "https://www.marketwatch.com/story/stocks-are-off-to-their-worst-december-start-since-2018-now-comes-oracle-3c234d88?mod=mw_rss_topstories",
+      "published": "2026-12-14T12:15:00Z",
+      "tags": [
+        "equities"
+      ]
+    },
+    {
+      "title": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
+      "published": "2026-12-14T12:13:32Z",
       "tags": [
         "wire"
       ]
     },
     {
-      "title": "Senate passes funding bill, averting government shutdown with hours to spare",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-      "published": "2026-12-12T02:05:02Z",
+      "title": "The quiet period on Anthropic is over. How Wall Street banks are valuing the AI giant.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories",
+      "published": "2026-12-14T12:07:00Z",
       "tags": [
         "wire"
+      ]
+    },
+    {
+      "title": "Rio Tinto bets $4 billion on copper growth despite AI jitters",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
+      "published": "2026-12-14T11:57:02Z",
+      "tags": [
+        "commodities"
+      ]
+    },
+    {
+      "title": "The Triple-A slice of a bond is supposed to be Wall Street\u2019s safest bet. A struggling Syracuse mall proves otherwise.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories",
+      "published": "2026-12-14T11:57:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/big-funds-are-backing-away-from-u-s-stocks-just-ahead-of-a-record-7-7-trillion-options-event-6f52904e?mod=mw_rss_topstories",
+      "published": "2026-12-14T11:22:00Z",
+      "tags": [
+        "equities"
+      ]
+    },
+    {
+      "title": "My mother left me her jewelry 10 years ago. My sister now wants proof it\u2019s mine. How can I fight back?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+      "published": "2026-12-14T11:15:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Bill Ackman is steering clear of Nvidia\u2019s stock \u2014 and says these three tech giants are much easier to bet on",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/bill-ackman-is-steering-clear-of-nvidias-stock-and-says-these-three-tech-giants-are-much-easier-to-bet-on-d4c0de1c?mod=mw_rss_topstories",
+      "published": "2026-12-14T11:15:00Z",
+      "tags": [
+        "equities"
+      ]
+    },
+    {
+      "title": "Morgan Stanley strategist says peak hawkishness is serving up a second \u2018fat pitch\u2019 for stocks",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/morgan-stanley-strategist-says-peak-hawkishness-is-serving-up-a-second-fat-pitch-for-stocks-e6f6bc9e?mod=mw_rss_topstories",
+      "published": "2026-12-14T11:04:00Z",
+      "tags": [
+        "equities"
+      ]
+    },
+    {
+      "title": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers\u2019 private credit bets",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html",
+      "published": "2026-12-14T10:45:51Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Last-minute revelation in Lisa Cook hearing: There\u2019s no DOJ case against her",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+      "published": "2026-12-14T10:25:06Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "\u2018I\u2019m so stressed\u2019: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who\u2019s right?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+      "published": "2026-12-14T10:15:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "UK says Russia \u2018almost certainly\u2019 behind energy cyberattack",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+      "published": "2026-12-14T10:08:57Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 \u2014 and now even Apple is showing signs of breakdown",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories",
+      "published": "2026-12-14T10:04:00Z",
+      "tags": [
+        "equities"
+      ]
+    },
+    {
+      "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+      "published": "2026-12-14T08:57:27Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Microsoft president warns lack of public trust could hold back AI innovation",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
+      "published": "2026-12-14T07:36:31Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "What are the main events for today?",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/what-are-the-main-events-for-today-106/",
+      "published": "2026-12-14T07:16:06Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+      "published": "2026-12-14T06:49:05Z",
+      "tags": [
+        "equities"
+      ]
+    },
+    {
+      "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+      "published": "2026-12-14T06:41:02Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
+      "published": "2026-12-14T06:27:40Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "investingLive Asia-Pacific market news: Prop firm costs could jump 116-fold",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-prop-firm-costs-could-jump-116-fold/",
+      "published": "2026-12-14T04:36:42Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+      "published": "2026-12-14T04:25:20Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
+      "published": "2026-12-14T03:13:05Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "South Korea\u2019s president tells CNBC now may be the \u2018cheapest time\u2019 to buy the country\u2019s stocks",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
+      "published": "2026-12-13T23:00:01Z",
+      "tags": [
+        "equities"
+      ]
+    },
+    {
+      "title": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html",
+      "published": "2026-12-13T23:00:01Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "NZ card spending drops 3.3% y/y in November as services sector stays stuck in low gear",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/nz-card-spending-drops-3-3-y-y-in-november-as-services-sector-stays-stuck-in-low-gear/",
+      "published": "2026-12-13T22:07:47Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+      "published": "2026-12-13T21:13:06Z",
+      "tags": [
+        "commodities"
       ]
     },
     {
       "title": "\u2018I work full time\u2019: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-      "published": "2026-12-12T02:01:00Z",
+      "published": "2026-12-13T18:15:00Z",
       "tags": [
         "wire"
       ]
     },
     {
-      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-      "published": "2026-12-12T01:31:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Netflix\u2019s World Cup deal shows it\u2019s getting serious about sports, but analysts question the payoff",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
-      "published": "2026-12-12T01:02:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
+      "title": "Vance calls on all Fortune 100 CEOs to support Trump Accounts",
       "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
-      "published": "2026-12-12T00:45:12Z",
+      "url": "https://www.cnbc.com/2026/12/13/jd-vance-employer-trump-accounts.html",
+      "published": "2026-12-13T17:42:59Z",
       "tags": [
         "wire"
       ]
     },
     {
-      "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
+      "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
       "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
-      "published": "2026-12-11T23:39:15Z",
+      "url": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
+      "published": "2026-12-13T17:39:45Z",
       "tags": [
         "wire"
       ]
     },
     {
-      "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
-      "published": "2026-12-11T22:33:00Z",
+      "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+      "published": "2026-12-13T15:46:31Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "4 big things we're watching in the stock market this week",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html",
+      "published": "2026-12-13T15:40:54Z",
       "tags": [
         "equities"
       ]
     },
     {
-      "title": "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+      "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
       "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
-      "published": "2026-12-11T22:29:18Z",
+      "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+      "published": "2026-12-13T14:50:37Z",
       "tags": [
         "wire"
       ]
     },
     {
-      "title": "Nvidia is changing the way it supplies its new chips. Here\u2019s what that could mean for revenue.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
-      "published": "2026-12-11T22:27:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Principal Financial\u2019s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
-      "published": "2026-12-11T22:23:00Z",
+      "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
+      "published": "2026-12-13T13:37:55Z",
       "tags": [
         "equities"
       ]
     },
     {
-      "title": "investingLive Americas FX news wrap 11 Dec: It\u2019s a Wrap: Fed talks hikes as oil slides 6%",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-11-dec-it-s-a-wrap-fed-talks-hikes-as-oil-slides-6/",
-      "published": "2026-12-11T22:19:13Z",
-      "tags": [
-        "macro",
-        "commodities",
-        "fx"
-      ]
-    },
-    {
-      "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
-      "published": "2026-12-11T22:08:00Z",
-      "tags": [
-        "equities"
-      ]
-    },
-    {
-      "title": "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. How can we get justice?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-      "published": "2026-12-11T22:00:00Z",
+      "title": "AI is changing how shoppers find gifts this holiday season",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
+      "published": "2026-12-13T13:00:01Z",
       "tags": [
         "wire"
       ]
     },
     {
-      "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+      "title": "BP weathered takeover talk. Now investors want to know what it\u2019ll do with its Iran war windfall",
       "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
-      "published": "2026-12-11T21:43:24Z",
+      "url": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+      "published": "2026-12-13T06:00:01Z",
       "tags": [
         "wire"
       ]
     },
     {
-      "title": "Principal outage: What to know as millions of customers can\u2019t access 401(k)s",
+      "title": "Auto industry slump gives booming defense sector a hiring boost",
       "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
-      "published": "2026-12-11T21:42:31Z",
+      "url": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html",
+      "published": "2026-12-13T06:00:01Z",
       "tags": [
         "wire"
       ]
     },
     {
-      "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+      "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
       "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
-      "published": "2026-12-11T21:41:41Z",
+      "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+      "published": "2026-12-12T20:28:14Z",
       "tags": [
         "wire"
       ]
     },
     {
-      "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
-      "published": "2026-12-11T21:41:00Z",
-      "tags": [
-        "macro"
-      ]
-    },
-    {
-      "title": "What\u2019s on tap next week? US retail sales and three big central bank decisions",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/",
-      "published": "2026-12-11T21:25:50Z",
+      "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+      "published": "2026-12-12T18:00:01Z",
       "tags": [
         "wire"
       ]
     },
     {
-      "title": "Government stock-trading ban tops voters\u2019 priorities as corruption concerns grip U.S.: CNBC survey",
+      "title": "Why the largest used car auction in the U.S. isn't worried about Carvana",
       "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
-      "published": "2026-12-11T20:37:45Z",
-      "tags": [
-        "equities"
-      ]
-    },
-    {
-      "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
-      "published": "2026-12-11T20:23:20Z",
-      "tags": [
-        "commodities"
-      ]
-    },
-    {
-      "title": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-      "published": "2026-12-11T19:58:33Z",
-      "tags": [
-        "commodities"
-      ]
-    },
-    {
-      "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-      "published": "2026-12-11T19:52:02Z",
-      "tags": [
-        "macro"
-      ]
-    },
-    {
-      "title": "OpenAI introduces GPT 6.3 Astra",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/openai-introduces-gpt-6-3-astra/",
-      "published": "2026-12-11T19:50:10Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
-      "published": "2026-12-11T19:25:30Z",
-      "tags": [
-        "equities"
-      ]
-    },
-    {
-      "title": "Meta soars in a tough week for the market. What's going right there",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/investingclub/2026/12/11/meta-soars-in-a-tough-week-for-the-market-whats-going-right-there.html",
-      "published": "2026-12-11T19:23:22Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Value investing has a huge lead over growth stocks in 2026 market. Is there still time to make a shift?",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/11/value-growth-stocks-investing.html",
-      "published": "2026-12-11T19:21:19Z",
-      "tags": [
-        "equities"
-      ]
-    },
-    {
-      "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
-      "published": "2026-12-11T19:00:01Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Trump says Putin agreed to \u2018Holiday Ceasefire\u2019 in war on Ukraine",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
-      "published": "2026-12-11T18:05:32Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "US Senate advances funding bill to avert government shutdown",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/us-senate-advances-funding-bill-to-avert-government-shutdown/",
-      "published": "2026-12-11T17:50:03Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Lisa Cook lawyer questions DOJ's role in Trump committee's hearing",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/11/lisa-cook-trump-hearing-doj-hassett.html",
-      "published": "2026-12-11T17:46:22Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "The CoreWeave panic is overdone. Here's why",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/11/the-coreweave-panic-is-overdone-heres-why.html",
-      "published": "2026-12-11T17:21:08Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html",
-      "published": "2026-12-11T17:05:55Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Is it rude to skip your work holiday party? Etiquette experts say it\u2019s \u2018mandatory fun\u2019",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/make-it/2026/12/11/skip-company-holiday-party-etiquette.html",
-      "published": "2026-12-11T16:45:01Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-      "source": "Federal Reserve",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-      "published": "2026-12-11T16:00:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Bill Gates says cyberattacks will be \u2018happening every week\u2019 as AI proliferates",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
-      "published": "2026-12-11T15:29:07Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "\u2018Tis the season for cord adding. Why are some TV viewers plugging back in now?",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html",
-      "published": "2026-12-11T15:18:52Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Who is Gadi Eisenkot, Israel\u2019s new prime minister?",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html",
-      "published": "2026-12-11T14:28:19Z",
+      "url": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
+      "published": "2026-12-12T12:00:01Z",
       "tags": [
         "wire"
       ]
