@@ -1,367 +1,366 @@
 {
-  "generated_at": "2026-12-16T04:56:09.584267Z",
+  "generated_at": "2026-12-16T15:49:59.331248Z",
   "mode": "live",
   "errors": [],
   "items": [
     {
-      "title": "Nvidia\u2019s Huang admitted to affairs with more foreign nationals, sources say",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-      "published": "2026-12-16T04:13:32Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
-      "published": "2026-12-16T03:40:23Z",
-      "tags": [
-        "equities"
-      ]
-    },
-    {
-      "title": "Australia jobs preview: employment seen rebounding, unemployment tipped at 4.9%",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/australia-jobs-preview-employment-seen-rebounding-unemployment-tipped-at-4-9/",
-      "published": "2026-12-16T03:07:05Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-      "published": "2026-12-16T02:54:29Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it\u2019s mine. What can I do?",
+      "title": "Global central banks are poised for a rare wave of synchronized rate hikes. Here is what markets expect.",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-      "published": "2026-12-16T02:30:00Z",
+      "url": "https://www.marketwatch.com/story/global-central-banks-are-poised-for-a-rare-wave-of-synchronized-rate-hikes-here-is-what-markets-expect-7bd13d3b?mod=mw_rss_topstories",
+      "published": "2026-12-16T15:41:00Z",
       "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "\u2018We\u2019ll never run out of money\u2019: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
-      "published": "2026-12-16T02:15:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Warren Buffett left 99% of his estate to charity \u2014 but that\u2019s not even the most surprising part of his will",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
-      "published": "2026-12-16T02:00:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "AMP forecasts mild Australian recession in 2027, with house prices falling 18% from peak",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/amp-forecasts-mild-australian-recession-in-2027-with-house-prices-falling-18-from-peak/",
-      "published": "2026-12-16T01:37:34Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Nvidia\u2019s stock has officially shed 50% in less than 50 trading days: \u2018We think it will be hard for a while\u2019",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
-      "published": "2026-12-16T01:35:00Z",
-      "tags": [
-        "equities"
-      ]
-    },
-    {
-      "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
-      "published": "2026-12-16T01:30:39Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Australia set for slower growth into 2027 as Westpac Leading Index stays below trend",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/australia-set-for-slower-growth-into-2027-as-westpac-leading-index-stays-below-trend/",
-      "published": "2026-12-16T01:18:02Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
-      "published": "2026-12-16T01:16:48Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Japan flash PMI rises to four-month high of 53.0, but confidence is weakest since 2020",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/japan-flash-pmi-rises-to-four-month-high-of-53-0-but-confidence-is-weakest-since-2020/",
-      "published": "2026-12-16T00:36:46Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "\u2018I\u2019m so stressed\u2019: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who\u2019s right?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-      "published": "2026-12-16T00:15:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Japan trade deficit more than doubles to 1.22 trillion yen as exports miss, imports jump",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/japan-trade-deficit-more-than-doubles-to-1-22-trillion-yen-as-exports-miss-imports-jump/",
-      "published": "2026-12-15T23:55:17Z",
-      "tags": [
-        "fx"
-      ]
-    },
-    {
-      "title": "Starbucks CEO says the coffee giant's turnaround is gaining steam",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/15/starbucks-ceo-says-the-coffee-giants-turnaround-is-gaining-steam.html",
-      "published": "2026-12-15T23:30:07Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "What the Uncle Nearest case teaches founders about telling investors the truth",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/make-it/2026/12/15/what-the-uncle-nearest-case-teaches-founders-about-telling-investors-the-truth.html",
-      "published": "2026-12-15T23:05:19Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Warren Buffett\u2019s will: Radical transparency or TMI?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
-      "published": "2026-12-15T22:48:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Principal Financial\u2019s 401(k) plans are back online following cybersecurity outage",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
-      "published": "2026-12-15T22:30:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/15/kalshi-asks-supreme-court-to-send-rulings-on-sports-contracts-back-to-appeals-courts.html",
-      "published": "2026-12-15T22:25:03Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Australian business activity falls at fastest pace since May 2020 as flash PMI hits 42.4",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/australian-business-activity-falls-at-fastest-pace-since-may-2020-as-flash-pmi-hits-42-4/",
-      "published": "2026-12-15T22:12:31Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "People from all walks of life are using AI more than ever before, CNBC survey finds",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/15/ai-usage-survey.html",
-      "published": "2026-12-15T21:48:51Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "H&R Block to pay $5 million in refunds in free tax filing settlement",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/15/hr-block-free-tax-filing-settlement.html",
-      "published": "2026-12-15T21:46:32Z",
-      "tags": [
-        "wire"
+        "macro"
       ]
     },
     {
       "title": "Rand Paul\u2019s new proposal: No Social Security for the children of rich people",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
-      "published": "2026-12-15T21:44:00Z",
+      "published": "2026-12-16T15:32:00Z",
       "tags": [
         "wire"
       ]
     },
     {
-      "title": "investingLive Americas FX news wrap 15 Dec: Dow and Nasdaq erase their 2026 gains",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/",
-      "published": "2026-12-15T21:42:08Z",
+      "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
+      "published": "2026-12-16T15:28:03Z",
       "tags": [
-        "fx",
-        "equities"
+        "wire"
       ]
     },
     {
-      "title": "Trump talks up fusion\u2019s \u2018tremendous potential\u2019 a day after Trump Media shareholders OK fusion-company merger",
+      "title": "WNBA MVP A'ja Wilson says the league needs a \u2018player-first\u2019 commissioner",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/16/wnba-mvp-aja-wilson-says-league-needs-a-player-first-commissioner.html",
+      "published": "2026-12-16T15:28:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Not-so-merry Christmas? U.S. economy appears to stumble at the end of the year.",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
-      "published": "2026-12-15T21:24:00Z",
+      "url": "https://www.marketwatch.com/story/not-so-merry-christmas-u-s-economy-appears-to-stumble-at-the-end-of-the-year-db55f113?mod=mw_rss_topstories",
+      "published": "2026-12-16T15:28:00Z",
       "tags": [
         "wire"
       ]
     },
     {
-      "title": "Economic and event calendar in Asia Wednesday, December 16, 2026.",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/economic-and-event-calendar-in-asia-wednesday-december-16-2026/",
-      "published": "2026-12-15T21:11:05Z",
+      "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
+      "published": "2026-12-16T15:27:07Z",
       "tags": [
         "wire"
       ]
     },
     {
-      "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
-      "published": "2026-12-15T21:08:00Z",
+      "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+      "published": "2026-12-16T15:20:25Z",
       "tags": [
         "wire"
       ]
     },
     {
-      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "title": "Apple announces $8.5 billion deal with Micron for memory",
       "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-      "published": "2026-12-15T20:34:26Z",
-      "tags": [
-        "macro"
-      ]
-    },
-    {
-      "title": "IRS staffing shortages limit in-person help for taxpayers, federal watchdog says",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/15/irs-taxpayer-assistance-centers-staffing-shortages.html",
-      "published": "2026-12-15T20:28:45Z",
+      "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+      "published": "2026-12-16T15:18:58Z",
       "tags": [
         "wire"
       ]
     },
     {
-      "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
+      "title": "Property Play: Major technology partnership announced to make buildings healthier",
       "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
-      "published": "2026-12-15T20:25:57Z",
-      "tags": [
-        "equities"
-      ]
-    },
-    {
-      "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html",
-      "published": "2026-12-15T20:10:10Z",
+      "url": "https://www.cnbc.com/2026/12/16/major-technology-partnership-announced-to-make-buildings-healthier.html",
+      "published": "2026-12-16T15:14:09Z",
       "tags": [
         "wire"
-      ]
-    },
-    {
-      "title": "How falling oil prices can take pressure off the Fed and help stocks",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html",
-      "published": "2026-12-15T19:55:58Z",
-      "tags": [
-        "macro",
-        "commodities",
-        "equities"
-      ]
-    },
-    {
-      "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
-      "published": "2026-12-15T19:25:23Z",
-      "tags": [
-        "equities"
       ]
     },
     {
       "title": "Principal\u2019s 401(k) accounts are back online after outage. What to check when you log in",
       "source": "CNBC Markets",
       "url": "https://www.cnbc.com/2026/12/15/principal-401k-outage-what-to-check.html",
-      "published": "2026-12-15T19:13:23Z",
+      "published": "2026-12-16T15:09:38Z",
       "tags": [
         "wire"
       ]
     },
     {
-      "title": "Principal's 401(k) outage shows how retirement savers are 'at the mercy' of their providers\u2014here's what you can do",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/make-it/2026/12/15/principal-401k-outage-what-to-do.html",
-      "published": "2026-12-15T19:10:30Z",
+      "title": "US October business inventories +0.7% vs +0.7% expected",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/us-october-business-inventories-0-7-vs-0-7-expected/",
+      "published": "2026-12-16T15:00:05Z",
       "tags": [
         "wire"
       ]
     },
     {
-      "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+      "title": "Two battered silver miners are joining forces in a $2.6 billion deal. Here\u2019s what it means for the beaten-down metal.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/two-battered-silver-miners-are-joining-forces-in-a-2-6-billion-deal-heres-what-it-means-for-the-beaten-down-metal-ab6c102d?mod=mw_rss_topstories",
+      "published": "2026-12-16T14:59:00Z",
+      "tags": [
+        "commodities",
+        "equities"
+      ]
+    },
+    {
+      "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
       "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
-      "published": "2026-12-15T18:28:58Z",
+      "url": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
+      "published": "2026-12-16T14:58:27Z",
       "tags": [
         "wire"
       ]
     },
     {
-      "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+      "title": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
       "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
-      "published": "2026-12-15T18:04:42Z",
+      "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
+      "published": "2026-12-16T14:45:46Z",
       "tags": [
         "wire"
       ]
     },
     {
-      "title": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
-      "published": "2026-12-15T17:26:04Z",
+      "title": "US December S&P Global flash services PMI 51.7 vs 54.4 expected",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/us-december-s-p-global-flash-services-pmi-51-7-vs-54-4-expected/",
+      "published": "2026-12-16T14:45:07Z",
+      "tags": [
+        "equities"
+      ]
+    },
+    {
+      "title": "Micron\u2019s stock zooms as the company reveals an $8.5 billion chip deal with Apple",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a?mod=mw_rss_topstories",
+      "published": "2026-12-16T14:43:00Z",
+      "tags": [
+        "equities"
+      ]
+    },
+    {
+      "title": "Are you wealthy for your age? Here\u2019s the net worth that puts you in the top 10% for your age group.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+      "published": "2026-12-16T14:38:00Z",
       "tags": [
         "wire"
       ]
     },
     {
-      "title": "The economy isn't doing Main Street many favors",
+      "title": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/microsoft-apple-and-alphabet-need-new-dividend-playbooks-for-the-ai-age-analyst-says-932ab67c?mod=mw_rss_topstories",
+      "published": "2026-12-16T14:32:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "US November industrial production -0.1% vs +0.1% expected",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/us-november-industrial-production-0-1-vs-0-1-expected/",
+      "published": "2026-12-16T14:20:39Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it\u2019s mine.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+      "published": "2026-12-16T14:18:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "\u2018We\u2019ll never run out of money\u2019: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+      "published": "2026-12-16T14:16:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
       "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
-      "published": "2026-12-15T17:00:32Z",
+      "url": "https://www.cnbc.com/investingclub/2026/12/16/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+      "published": "2026-12-16T14:06:20Z",
+      "tags": [
+        "equities"
+      ]
+    },
+    {
+      "title": "American Airlines hikes frequent flyer status requirements for the first time in years. Here's what's changing",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/16/american-airlines-aadvantage-status-requirements.html",
+      "published": "2026-12-16T14:00:01Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "\u2018We want to avoid costly mistakes\u2019: My son will receive a $300,000 settlement. How does he protect it from the IRS?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+      "published": "2026-12-16T14:00:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+      "published": "2026-12-16T13:52:39Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "US November advance retail sales +0.0% vs +0.0% expected",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/us-november-advance-retail-sales-vs-0-0-expected/",
+      "published": "2026-12-16T13:30:06Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Nvidia\u2019s Huang admitted to affairs with more foreign nationals, sources say",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+      "published": "2026-12-16T12:55:28Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Rory McIlroy to design 2031 Ryder Cup golf course in Spain",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/16/rory-mcilroy-to-design-2031-ryder-cup-golf-course-in-spain-.html",
+      "published": "2026-12-16T12:53:55Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+      "published": "2026-12-16T12:44:33Z",
+      "tags": [
+        "crypto"
+      ]
+    },
+    {
+      "title": "Why AstraZeneca just bet $11 billion on a tiny corner of the obesity market",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/16/astrazeneca-deal-obesity-rhythm-glp1.html",
+      "published": "2026-12-16T12:35:53Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "investingLive European session wrap: Dollar keeps climbing as stocks stay on shaky ground",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/investinglive-european-session-wrap-dollar-keeps-climbing-as-stocks-stay-on-shaky-ground/",
+      "published": "2026-12-16T12:16:27Z",
+      "tags": [
+        "fx",
+        "equities"
+      ]
+    },
+    {
+      "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
+      "published": "2026-12-16T12:00:01Z",
+      "tags": [
+        "fx"
+      ]
+    },
+    {
+      "title": "Trump\u2019s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+      "published": "2026-12-16T10:21:11Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+      "published": "2026-12-16T10:12:03Z",
+      "tags": [
+        "equities"
+      ]
+    },
+    {
+      "title": "UK December flash services PMI 50.5 vs 52.9 expected",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/uk-december-flash-services-pmi-50-5-vs-52-9-expected/",
+      "published": "2026-12-16T09:30:08Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Eurozone PMI disappoints as economic momentum loses traction in December",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/eurozone-pmi-disappoints-as-economic-momentum-loses-traction-in-december/",
+      "published": "2026-12-16T09:01:08Z",
+      "tags": [
+        "fx"
+      ]
+    },
+    {
+      "title": "Germany December flash manufacturing PMI 52.1 vs 54.6 expected",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/germany-december-flash-manufacturing-pmi-52-1-vs-54-6-expected/",
+      "published": "2026-12-16T08:30:04Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "French economy stumbles further in December as services activity deteriorates - PMI data",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/french-economy-stumbles-further-in-december-as-services-activity-deteriorates-pmi-data/",
+      "published": "2026-12-16T08:15:19Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+      "published": "2026-12-16T07:58:06Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "What are the main events for today?",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/what-are-the-main-events-for-today-108/",
+      "published": "2026-12-16T07:35:52Z",
       "tags": [
         "wire"
       ]
