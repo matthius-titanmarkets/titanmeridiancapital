@@ -1,158 +1,193 @@
 {
-  "generated_at": "2026-12-17T10:17:48.628007Z",
+  "generated_at": "2026-12-17T16:47:19.889451Z",
   "mode": "live",
   "errors": [],
   "items": [
     {
-      "title": "\u2018I can afford it\u2019: My brother asked me for $2,000 to buy his children Christmas gifts. Do I say yes?",
+      "title": "House votes to override Trump veto of Epstein files bill",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+      "published": "2026-12-17T16:32:44Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Why AMD and Broadcom are among Wells Fargo\u2019s top chip stocks for next year \u2014 but Micron isn\u2019t",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-      "published": "2026-12-17T10:15:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Jeep maker Stellantis falls behind Renault in market cap as Chinese competition bites",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
-      "published": "2026-12-17T10:12:39Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Wall Street is growing wary of AI debt. Here\u2019s what it will still finance",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
-      "published": "2026-12-17T10:07:29Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Eurozone November final CPI +3.7% vs +3.7% y/y prelim",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/eurozone-november-final-cpi-3-7-vs-3-7-y-y-prelim/",
-      "published": "2026-12-17T10:00:24Z",
-      "tags": [
-        "macro",
-        "fx"
-      ]
-    },
-    {
-      "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
-      "published": "2026-12-17T10:00:01Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
-      "published": "2026-12-17T09:51:00Z",
+      "url": "https://www.marketwatch.com/story/why-amd-and-broadcom-are-among-wells-fargos-top-chip-stocks-for-next-year-but-micron-isnt-d9cadfe7?mod=mw_rss_topstories",
+      "published": "2026-12-17T16:28:00Z",
       "tags": [
         "equities"
       ]
     },
     {
-      "title": "German business confidence edges higher in December but the outlook remains uncertain",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/german-business-confidence-edges-higher-in-december-but-the-outlook-remains-uncertain/",
-      "published": "2026-12-17T09:00:40Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
+      "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
       "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
-      "published": "2026-12-17T08:56:23Z",
+      "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+      "published": "2026-12-17T16:27:31Z",
       "tags": [
-        "wire"
+        "macro"
       ]
     },
     {
-      "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+      "title": "How to protect your money and data from AI threats \u2014 and prepare for outages",
       "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
-      "published": "2026-12-17T08:01:06Z",
+      "url": "https://www.cnbc.com/2026/12/17/how-to-protect-financial-accounts-from-cyberattacks.html",
+      "published": "2026-12-17T16:26:22Z",
       "tags": [
         "wire"
       ]
     },
     {
-      "title": "French business confidence improves slightly but remains subdued in December",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/french-business-confidence-improves-slightly-but-remains-subdued-in-december/",
-      "published": "2026-12-17T07:45:40Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "What are the main events for today?",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/what-are-the-main-events-for-today-109/",
-      "published": "2026-12-17T07:37:18Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
+      "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
       "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
-      "published": "2026-12-17T07:29:23Z",
+      "url": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+      "published": "2026-12-17T16:26:01Z",
       "tags": [
         "wire"
       ]
     },
     {
-      "title": "Small businesses are betting against their own losses. Here\u2019s how it could pay off",
+      "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
       "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-      "published": "2026-12-17T05:07:40Z",
+      "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+      "published": "2026-12-17T16:18:27Z",
       "tags": [
         "wire"
       ]
     },
     {
-      "title": "investingLive Asia-Pacific market news: chip shares rebound",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/",
-      "published": "2026-12-17T04:31:06Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+      "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
       "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-      "published": "2026-12-17T03:52:12Z",
+      "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+      "published": "2026-12-17T16:17:21Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Why the E.U. just fined TikTok $2 billion for acting like a \u2018slot machine\u2019 \u2014 and ordered it to kill infinite scroll",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/why-the-e-u-just-fined-tiktok-2-billion-for-acting-like-a-slot-machine-and-ordered-it-to-kill-infinite-scroll-a0166743?mod=mw_rss_topstories",
+      "published": "2026-12-17T16:11:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+      "published": "2026-12-17T16:04:38Z",
       "tags": [
         "commodities"
       ]
     },
     {
-      "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
+      "title": "We're adding to our position in a consumer stock that's out of favor",
       "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
-      "published": "2026-12-17T03:40:41Z",
+      "url": "https://www.cnbc.com/investingclub/2026/12/17/were-adding-to-our-position-in-a-consumer-stock-thats-out-of-favor-.html",
+      "published": "2026-12-17T16:04:24Z",
+      "tags": [
+        "equities"
+      ]
+    },
+    {
+      "title": "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+      "published": "2026-12-17T16:02:48Z",
+      "tags": [
+        "macro"
+      ]
+    },
+    {
+      "title": "Gen Z and millennials are saving in their 401(k)s earlier than any generation before them. So why are they raiding them?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/gen-z-and-millennials-are-saving-in-their-401-k-s-earlier-than-any-generation-before-them-so-why-are-they-raiding-them-ab4a207e?mod=mw_rss_topstories",
+      "published": "2026-12-17T16:00:00Z",
       "tags": [
         "wire"
+      ]
+    },
+    {
+      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+      "published": "2026-12-17T16:00:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+      "published": "2026-12-17T16:00:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
+      "published": "2026-12-17T15:57:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia\u2019s advanced chips at Senate hearing",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
+      "published": "2026-12-17T15:47:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "US House votes to override Trump's Epstein files veto",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/us-house-votes-to-override-trump-s-epstein-files-veto/",
+      "published": "2026-12-17T15:38:32Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Nvidia\u2019s stock heads for its biggest gain since the day of Jensen Huang\u2019s return",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
+      "published": "2026-12-17T15:35:00Z",
+      "tags": [
+        "equities"
       ]
     },
     {
       "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
       "source": "CNBC Markets",
       "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
-      "published": "2026-12-17T01:39:29Z",
+      "published": "2026-12-17T15:30:43Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "We planned a trip to Italy on our Social Security budget \u2014 and saved hundreds of dollars by using AI",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
+      "published": "2026-12-17T15:30:00Z",
+      "tags": [
+        "fx"
+      ]
+    },
+    {
+      "title": "\u2018We\u2019ll never run out of money\u2019: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+      "published": "2026-12-17T15:15:00Z",
       "tags": [
         "wire"
       ]
@@ -161,208 +196,172 @@
       "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
       "source": "CNBC Markets",
       "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
-      "published": "2026-12-17T01:34:16Z",
+      "published": "2026-12-17T15:11:08Z",
       "tags": [
         "wire"
       ]
     },
     {
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "title": "Are you wealthy for your age? Here\u2019s the net worth that puts you in the top 10% for your age group.",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "published": "2026-12-17T01:30:00Z",
+      "url": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+      "published": "2026-12-17T15:10:00Z",
       "tags": [
         "wire"
       ]
     },
     {
-      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
       "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
-      "published": "2026-12-17T01:22:57Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
-      "published": "2026-12-17T01:16:01Z",
-      "tags": [
-        "crypto"
-      ]
-    },
-    {
-      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-      "published": "2026-12-17T01:16:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-      "published": "2026-12-17T01:15:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
-      "published": "2026-12-17T01:14:18Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Australian unemployment falls to 4.8%, but 42,000 full-time jobs disappear",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/australian-unemployment-falls-to-4-8-but-42-000-full-time-jobs-disappear/",
-      "published": "2026-12-17T01:07:32Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
-      "published": "2026-12-17T00:52:38Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Australia jobs data: Unemployment rate 4.8% (expected 4.9%, prior 4.9%)",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/australia-jobs-data-unemployment-rate-4-8-expected-4-9-prior-4-9/",
-      "published": "2026-12-17T00:31:23Z",
-      "tags": [
-        "macro"
-      ]
-    },
-    {
-      "title": "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-      "published": "2026-12-17T00:01:01Z",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "published": "2026-12-17T15:09:51Z",
       "tags": [
         "macro",
         "fx"
       ]
     },
     {
-      "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+      "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
       "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-      "published": "2026-12-16T23:48:39Z",
+      "url": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
+      "published": "2026-12-17T15:08:21Z",
       "tags": [
         "wire"
       ]
     },
     {
-      "title": "\u2018We were basically flying blind\u2019 \u2014 Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
+      "title": "Moderna\u2019s stock rallies as vaccine developed with Merck shows \u2018encouraging\u2019 results in bladder cancer",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
-      "published": "2026-12-16T23:27:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Gov. Abbott looks to cement his legacy with TSMC\u2019s $22 billion Texas buildout plan",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
-      "published": "2026-12-16T23:18:14Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Jim Cramer explains why Wall Street needs some bad news \u2014 but not too much of it",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/16/cramer-why-wall-street-needs-some-bad-news-but-not-too-much-of-it.html",
-      "published": "2026-12-16T23:14:02Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Salesforce\u2019s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
-      "published": "2026-12-16T22:48:00Z",
+      "url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
+      "published": "2026-12-17T15:08:00Z",
       "tags": [
         "equities"
       ]
     },
     {
-      "title": "Nvidia\u2019s stock edges higher, but the company\u2019s challenges are mounting",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
-      "published": "2026-12-16T22:46:00Z",
-      "tags": [
-        "equities"
-      ]
-    },
-    {
-      "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
+      "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
       "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
-      "published": "2026-12-16T22:45:46Z",
-      "tags": [
-        "equities"
-      ]
-    },
-    {
-      "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
-      "published": "2026-12-16T22:11:21Z",
+      "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
+      "published": "2026-12-17T15:04:28Z",
       "tags": [
         "wire"
       ]
     },
     {
-      "title": "NZ GDP miss: kiwi falls and a former Labour candidate blames government policy",
+      "title": "US November pending home sales -0.6% vs -0.1% expected",
       "source": "ForexLive",
-      "url": "https://investinglive.com/news/nz-gdp-miss-kiwi-falls-and-a-former-labour-candidate-blames-government-policy/",
-      "published": "2026-12-16T22:05:40Z",
+      "url": "https://investinglive.com/news/us-november-pending-home-sales-0-6-vs-0-1-expected/",
+      "published": "2026-12-17T15:01:17Z",
       "tags": [
         "wire"
       ]
     },
     {
-      "title": "Micron\u2019s earnings report is expected to show major growth \u2014 but Wall Street is jittery",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
-      "published": "2026-12-16T21:54:00Z",
+      "title": "Chipotle\u2019s removal of nonstick grill liners may be a tougher sell for other chains",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/17/chipotle-nonstick-grill-liners.html",
+      "published": "2026-12-17T14:46:22Z",
       "tags": [
-        "equities"
+        "wire"
       ]
     },
     {
-      "title": "New Zealand Q3 GDP grows just 0.3%, half the RBNZ's estimate, as Q2 is revised to zero",
+      "title": "New York City Council votes on delivery bill Amazon has fought for months",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+      "published": "2026-12-17T14:39:23Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+      "published": "2026-12-17T14:30:01Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/17/trump-accounts-spacex-shares.html",
+      "published": "2026-12-17T14:25:44Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "The VIP events topping the calendar for the ultra-wealthy in 2027",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/17/the-vip-events-topping-the-calendar-for-the-ultra-wealthy-in-2027.html",
+      "published": "2026-12-17T14:11:33Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Proptech funding falls in 2026, but construction is a clear winner",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/17/proptech-funding-falls-in-2026-but-construction-is-a-clear-winner.html",
+      "published": "2026-12-17T14:04:29Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Philadelphia Fed Business Index for December 2.3 vs 12.0 estimate",
       "source": "ForexLive",
-      "url": "https://investinglive.com/news/new-zealand-q3-gdp-grows-just-0-3-half-the-rbnz-s-estimate-as-q2-is-revised-to-zero/",
-      "published": "2026-12-16T21:48:59Z",
+      "url": "https://investinglive.com/news/philadelphia-fed-business-index-for-december-2-3-vs-12-0-estimate/",
+      "published": "2026-12-17T13:31:01Z",
+      "tags": [
+        "macro"
+      ]
+    },
+    {
+      "title": "Canada November PPI -2.9% vs -0.1% expected",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/canada-november-ppi-2-9-vs-0-1-expected/",
+      "published": "2026-12-17T13:30:35Z",
       "tags": [
         "wire"
       ]
     },
     {
-      "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
-      "published": "2026-12-16T21:41:00Z",
+      "title": "US November housing starts 1.191m vs 1.254m expected",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/us-november-housing-starts-vs-1-254m-expected/",
+      "published": "2026-12-17T13:30:28Z",
       "tags": [
-        "equities"
+        "wire"
+      ]
+    },
+    {
+      "title": "US initial claims for the current week 181K vs 195K estimate",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/us-initial-claims-for-the-current-week-181k-vs-195k-estimate/",
+      "published": "2026-12-17T13:30:22Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "US November import price index +0.8% m/m vs -0.4% expected",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/us-november-import-price-index-0-8-m-m-vs-0-4-expected/",
+      "published": "2026-12-17T13:30:15Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+      "published": "2026-12-17T13:22:18Z",
+      "tags": [
+        "wire"
       ]
     }
   ]
