@@ -1,13 +1,149 @@
 {
-  "generated_at": "2026-12-17T03:00:12.059771Z",
+  "generated_at": "2026-12-17T10:17:48.628007Z",
   "mode": "live",
   "errors": [],
   "items": [
     {
+      "title": "\u2018I can afford it\u2019: My brother asked me for $2,000 to buy his children Christmas gifts. Do I say yes?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "published": "2026-12-17T10:15:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Jeep maker Stellantis falls behind Renault in market cap as Chinese competition bites",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
+      "published": "2026-12-17T10:12:39Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Wall Street is growing wary of AI debt. Here\u2019s what it will still finance",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+      "published": "2026-12-17T10:07:29Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Eurozone November final CPI +3.7% vs +3.7% y/y prelim",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/eurozone-november-final-cpi-3-7-vs-3-7-y-y-prelim/",
+      "published": "2026-12-17T10:00:24Z",
+      "tags": [
+        "macro",
+        "fx"
+      ]
+    },
+    {
+      "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
+      "published": "2026-12-17T10:00:01Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
+      "published": "2026-12-17T09:51:00Z",
+      "tags": [
+        "equities"
+      ]
+    },
+    {
+      "title": "German business confidence edges higher in December but the outlook remains uncertain",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/german-business-confidence-edges-higher-in-december-but-the-outlook-remains-uncertain/",
+      "published": "2026-12-17T09:00:40Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+      "published": "2026-12-17T08:56:23Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
+      "published": "2026-12-17T08:01:06Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "French business confidence improves slightly but remains subdued in December",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/french-business-confidence-improves-slightly-but-remains-subdued-in-december/",
+      "published": "2026-12-17T07:45:40Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "What are the main events for today?",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/what-are-the-main-events-for-today-109/",
+      "published": "2026-12-17T07:37:18Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+      "published": "2026-12-17T07:29:23Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Small businesses are betting against their own losses. Here\u2019s how it could pay off",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+      "published": "2026-12-17T05:07:40Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "investingLive Asia-Pacific market news: chip shares rebound",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/",
+      "published": "2026-12-17T04:31:06Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+      "published": "2026-12-17T03:52:12Z",
+      "tags": [
+        "commodities"
+      ]
+    },
+    {
       "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
       "source": "CNBC Markets",
       "url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
-      "published": "2026-12-17T02:09:37Z",
+      "published": "2026-12-17T03:40:41Z",
       "tags": [
         "wire"
       ]
@@ -158,15 +294,6 @@
       ]
     },
     {
-      "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
-      "published": "2026-12-16T23:11:24Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
       "title": "Salesforce\u2019s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
@@ -191,15 +318,6 @@
       "published": "2026-12-16T22:45:46Z",
       "tags": [
         "equities"
-      ]
-    },
-    {
-      "title": "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-      "published": "2026-12-16T22:44:02Z",
-      "tags": [
-        "wire"
       ]
     },
     {
@@ -245,125 +363,6 @@
       "published": "2026-12-16T21:41:00Z",
       "tags": [
         "equities"
-      ]
-    },
-    {
-      "title": "investingLive Americas FX news wrap 16 Dec: Nasdaq rebounds as the dollar. yields and oil climb",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-16-dec-nasdaq-rebounds-as-the-dollar-yields-and-oil-climb/",
-      "published": "2026-12-16T21:30:39Z",
-      "tags": [
-        "commodities",
-        "fx",
-        "equities"
-      ]
-    },
-    {
-      "title": "Howard Lutnick will testify Thursday. He's already started answering questions",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html",
-      "published": "2026-12-16T21:15:47Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "New Zealand GDP preview: a 0.5% rise may still fall short of the RBNZ's estimate",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/new-zealand-gdp-preview-a-0-5-rise-may-still-fall-short-of-the-rbnz-s-estimate/",
-      "published": "2026-12-16T21:14:45Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "These hardware stocks look like the safest bets in an \u2018AI doomsday\u2019 scenario, analyst says",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
-      "published": "2026-12-16T21:13:00Z",
-      "tags": [
-        "equities"
-      ]
-    },
-    {
-      "title": "Disney\u2019s ABC renews \u2018Jimmy Kimmel Live!\u2019 for one year",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html",
-      "published": "2026-12-16T21:00:15Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "\u2018I\u2019m so stressed\u2019: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who\u2019s right?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-      "published": "2026-12-16T21:00:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Options Action: A massive trade just happened in Anthropic",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html",
-      "published": "2026-12-16T20:56:25Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Apple announces $8.5 billion deal with Micron for memory",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
-      "published": "2026-12-16T20:48:55Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
-      "published": "2026-12-16T20:33:59Z",
-      "tags": [
-        "crypto"
-      ]
-    },
-    {
-      "title": "Principal CEO: Signs \u2018AI was involved\u2019 in cyberattack",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
-      "published": "2026-12-16T20:33:01Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
-      "published": "2026-12-16T19:46:38Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Kathryn Minshew: Jensen Huang isn\u2019t the problem with corporate America, he\u2019s a symptom",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html",
-      "published": "2026-12-16T19:40:34Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-      "published": "2026-12-16T19:15:44Z",
-      "tags": [
-        "wire"
       ]
     }
   ]
