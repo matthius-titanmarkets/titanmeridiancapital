@@ -1,13 +1,104 @@
 {
-  "generated_at": "2026-12-21T04:00:06.664644Z",
+  "generated_at": "2026-12-21T11:40:48.099198Z",
   "mode": "live",
   "errors": [],
   "items": [
     {
-      "title": "Nvidia customer Megaspeed could face further action in Singapore",
+      "title": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories",
+      "published": "2026-12-21T11:21:00Z",
+      "tags": [
+        "equities"
+      ]
+    },
+    {
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "published": "2026-12-21T11:15:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Is the AI slump over? Citadel Securities just turned bullish for the first time since summer.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
+      "published": "2026-12-21T11:08:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
       "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
-      "published": "2026-12-21T03:38:01Z",
+      "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+      "published": "2026-12-21T10:55:35Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Higher yields are only half the story. Why bond pros see more upside in 2027",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
+      "published": "2026-12-21T10:29:41Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "The three hurdles holding back stocks are gone, says Morgan Stanley. Here\u2019s where to put your money next.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/the-three-hurdles-holding-back-stocks-are-gone-says-morgan-stanley-heres-where-to-put-your-money-next-c109fccc?mod=mw_rss_topstories",
+      "published": "2026-12-21T10:21:00Z",
+      "tags": [
+        "equities"
+      ]
+    },
+    {
+      "title": "\u2018I almost blew a gasket\u2019: I put $5,000 in a 529 for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+      "published": "2026-12-21T10:15:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Market radar: The three market risks that aren't taking a Christmas break",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/market-radar-the-three-market-risks-that-aren-t-taking-a-christmas-break/",
+      "published": "2026-12-21T10:05:20Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Nicolas Cage\u2019s beachfront Malibu home is boarded up, still threatened by huge sinkhole",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/nicolas-cages-beachfront-malibu-home-is-boarded-up-still-threatened-by-huge-sinkhole-e69fa937?mod=mw_rss_topstories",
+      "published": "2026-12-21T10:03:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Is Santa real? Goldman Sachs says these forces could drive a stock-market rally into the end of the year.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/is-santa-real-goldman-sachs-says-market-forces-could-drive-a-stock-market-rally-into-the-end-of-the-year-732dfeb5?mod=mw_rss_topstories",
+      "published": "2026-12-21T10:00:00Z",
+      "tags": [
+        "commodities",
+        "equities"
+      ]
+    },
+    {
+      "title": "TV host Andy Cohen buys a $3.1 million condo in a historic West Village building he already lives in",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/tv-host-andy-cohen-buys-a-3-1-million-condo-in-a-historic-west-village-building-he-already-lives-in-c20efc4a?mod=mw_rss_topstories",
+      "published": "2026-12-21T09:58:00Z",
       "tags": [
         "wire"
       ]
@@ -16,9 +107,63 @@
       "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
       "source": "CNBC Markets",
       "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-      "published": "2026-12-21T01:35:58Z",
+      "published": "2026-12-21T08:28:12Z",
       "tags": [
         "equities"
+      ]
+    },
+    {
+      "title": "OpenAI agents hold a virtual wedding and train a \u2018daughter\u2019 model \u2014 raising alarms about human control",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
+      "published": "2026-12-21T08:26:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "War, upsets and upheaval: Defining geopolitical moments of 2026",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
+      "published": "2026-12-21T07:22:50Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+      "published": "2026-12-21T05:04:04Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "investingLive Asia-Pacific market news: Asian stocks rallied",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asian-stocks-rallied/",
+      "published": "2026-12-21T04:34:43Z",
+      "tags": [
+        "equities"
+      ]
+    },
+    {
+      "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "published": "2026-12-21T04:30:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Nvidia customer Megaspeed could face further action in Singapore",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+      "published": "2026-12-21T03:38:01Z",
+      "tags": [
+        "wire"
       ]
     },
     {
@@ -76,6 +221,15 @@
       ]
     },
     {
+      "title": "Annual defense bill fails for first time in over six decades",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html",
+      "published": "2026-12-20T20:07:09Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
       "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
       "source": "CNBC Markets",
       "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
@@ -94,37 +248,10 @@
       ]
     },
     {
-      "title": "3 big things we're watching in the holiday-shortened trading week ahead",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
-      "published": "2026-12-20T18:18:35Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
       "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
       "source": "CNBC Markets",
       "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
       "published": "2026-12-20T18:18:29Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "published": "2026-12-20T17:05:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "published": "2026-12-20T16:45:00Z",
       "tags": [
         "wire"
       ]
@@ -136,24 +263,6 @@
       "published": "2026-12-20T16:30:02Z",
       "tags": [
         "wire"
-      ]
-    },
-    {
-      "title": "How Micron morphed into one of America\u2019s biggest moneymakers \u2014 in three charts",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
-      "published": "2026-12-20T15:01:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Can stocks pull off the sort of Christmas miracle we haven\u2019t seen in 18 years?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
-      "published": "2026-12-20T14:59:00Z",
-      "tags": [
-        "equities"
       ]
     },
     {
@@ -170,24 +279,6 @@
       "source": "CNBC Markets",
       "url": "https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html",
       "published": "2026-12-20T14:00:01Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "published": "2026-12-20T14:00:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
-      "published": "2026-12-20T13:26:34Z",
       "tags": [
         "wire"
       ]
@@ -229,15 +320,6 @@
       ]
     },
     {
-      "title": "Stocks just surged out of correction territory \u2014 why that\u2019s actually bad news for the bulls",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
-      "published": "2026-12-20T13:00:00Z",
-      "tags": [
-        "equities"
-      ]
-    },
-    {
       "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
       "source": "CNBC Markets",
       "url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
@@ -253,42 +335,6 @@
       "published": "2026-12-20T12:30:21Z",
       "tags": [
         "wire"
-      ]
-    },
-    {
-      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-      "published": "2026-12-19T23:00:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-      "published": "2026-12-19T22:00:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it\u2019s mine.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-      "published": "2026-12-19T20:00:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Why cybersecurity stocks are a \u2018contra-AI trade\u2019 built to win in almost any scenario, according to BofA",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-      "published": "2026-12-19T19:31:00Z",
-      "tags": [
-        "equities"
       ]
     },
     {
@@ -310,55 +356,10 @@
       ]
     },
     {
-      "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
-      "published": "2026-12-19T13:10:02Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
       "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
       "source": "CNBC Markets",
       "url": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
       "published": "2026-12-19T13:00:01Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
-      "published": "2026-12-19T12:00:01Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
-      "published": "2026-12-19T06:00:01Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-      "published": "2026-12-19T04:28:46Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Jim Cramer\u2019s guide to investing: two lessons every investor should learn",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
-      "published": "2026-12-18T23:14:06Z",
       "tags": [
         "wire"
       ]
