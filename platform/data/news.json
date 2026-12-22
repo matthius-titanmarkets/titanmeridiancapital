@@ -1,13 +1,49 @@
 {
-  "generated_at": "2026-12-21T20:48:45.423574Z",
+  "generated_at": "2026-12-22T02:32:57.017943Z",
   "mode": "live",
   "errors": [],
   "items": [
     {
-      "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
+      "title": "Nike ends lifetime deal with Kevin Durant",
       "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-      "published": "2026-12-21T20:32:30Z",
+      "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+      "published": "2026-12-22T02:30:43Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Is it fair to ask a family member for a loan right before Christmas?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+      "published": "2026-12-22T01:35:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Ni\u00f1o",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+      "published": "2026-12-22T01:14:14Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "published": "2026-12-22T00:32:05Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "US chip bill puts ASML in the firing line: four ways China could hit back",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/us-chip-bill-puts-asml-in-the-firing-line-four-ways-china-could-hit-back/",
+      "published": "2026-12-22T00:28:43Z",
       "tags": [
         "wire"
       ]
@@ -16,16 +52,152 @@
       "title": "I put $5,000 in a 529 plan for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-      "published": "2026-12-21T20:15:00Z",
+      "published": "2026-12-21T23:45:00Z",
       "tags": [
         "wire"
       ]
     },
     {
-      "title": "Nvidia CEO Jensen Huang vows to work \u2018tirelessly\u2019 to regain trust. Here's his holiday letter to employees",
+      "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
       "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
-      "published": "2026-12-21T20:09:14Z",
+      "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+      "published": "2026-12-21T23:37:11Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "published": "2026-12-21T23:35:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Jim Cramer breaks down the catalysts behind Wall Street\u2019s remarkable turnaround",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
+      "published": "2026-12-21T23:25:01Z",
+      "tags": [
+        "equities"
+      ]
+    },
+    {
+      "title": "SpaceX shares are landing in \u2018Trump accounts.\u2019 This is the best way to use that investment.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+      "published": "2026-12-21T23:25:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Buy-now-pay-later may push teens to overspend. Here\u2019s how to prepare them.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+      "published": "2026-12-21T22:47:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "published": "2026-12-21T22:08:11Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+      "published": "2026-12-21T22:07:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Christmas tree indicator points to cautious consumer spending",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+      "published": "2026-12-21T21:47:30Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
+      "published": "2026-12-21T21:47:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "investingLive Americas FX news wrap 21 Dec: It's a Wrap: Stocks climb, but chip stocks struggle",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-21-dec-it-s-a-wrap-stocks-climb-but-chip-stocks-struggle/",
+      "published": "2026-12-21T21:45:39Z",
+      "tags": [
+        "fx",
+        "equities"
+      ]
+    },
+    {
+      "title": "AST SpaceMobile\u2019s stock just got a huge boost from America\u2019s biggest wireless carriers",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+      "published": "2026-12-21T21:32:00Z",
+      "tags": [
+        "equities"
+      ]
+    },
+    {
+      "title": "Alphabet\u2019s stock gets a much-needed jolt from rapid-fire AI launches",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
+      "published": "2026-12-21T21:30:00Z",
+      "tags": [
+        "equities"
+      ]
+    },
+    {
+      "title": "10-year Treasury yield retakes 5%. Here\u2019s why it\u2019s rising before the holidays",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+      "published": "2026-12-21T21:07:17Z",
+      "tags": [
+        "macro"
+      ]
+    },
+    {
+      "title": "Capital One to buy Cars.com for about $993 million",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "published": "2026-12-21T21:05:55Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+      "published": "2026-12-21T21:04:44Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement ta",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "published": "2026-12-21T21:00:00Z",
       "tags": [
         "wire"
       ]
@@ -49,46 +221,10 @@
       ]
     },
     {
-      "title": "Christmas tree indicator points to cautious consumer spending",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-      "published": "2026-12-21T20:02:08Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
       "title": "I used air miles to purchase flights for my partner and me. He insists that\u2019s free money. Who\u2019s right?",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
       "published": "2026-12-21T20:00:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "published": "2026-12-21T20:00:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-      "published": "2026-12-21T19:56:26Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-      "published": "2026-12-21T19:53:42Z",
       "tags": [
         "wire"
       ]
@@ -103,24 +239,6 @@
       ]
     },
     {
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "published": "2026-12-21T19:30:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "10-year Treasury yield retakes 5%. Here\u2019s why it\u2019s rising before the holidays",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-      "published": "2026-12-21T19:17:13Z",
-      "tags": [
-        "macro"
-      ]
-    },
-    {
       "title": "How wealthy investors use stock market volatility to save on taxes",
       "source": "CNBC Markets",
       "url": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
@@ -130,19 +248,10 @@
       ]
     },
     {
-      "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins \u2014 what\u2019s next?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
-      "published": "2026-12-21T19:08:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "\u2018The house feels hostile as we age\u2019: We spent $35,000 making our \u2018forever\u2019 home safe for our retirement",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-      "published": "2026-12-21T18:32:00Z",
+      "title": "Timoth\u00e9e Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+      "published": "2026-12-21T18:45:08Z",
       "tags": [
         "wire"
       ]
@@ -158,42 +267,6 @@
       ]
     },
     {
-      "title": "More Epstein files may be released in days. Here\u2019s how it could hit stocks.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/more-epstein-files-may-be-released-in-days-heres-how-it-could-hit-stocks-2599b0ea?mod=mw_rss_topstories",
-      "published": "2026-12-21T18:16:00Z",
-      "tags": [
-        "equities"
-      ]
-    },
-    {
-      "title": "Is it fair to ask a family member for a loan right before Christmas?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-      "published": "2026-12-21T18:15:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "That pre-Christmas bump isn\u2019t a \u2018Santa Claus rally\u2019 \u2014 here\u2019s why the difference matters for your money",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/that-pre-christmas-bump-isnt-a-santa-claus-rally-heres-why-the-difference-matters-for-your-money-6c15acd0?mod=mw_rss_topstories",
-      "published": "2026-12-21T18:03:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Alphabet\u2019s stock gets a much-needed jolt from rapid-fire AI launches",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
-      "published": "2026-12-21T18:02:00Z",
-      "tags": [
-        "equities"
-      ]
-    },
-    {
       "title": "Sotheby's, Christie's post record 2026 sales as demand surges for art, dinosaur fossils and other collectibles",
       "source": "CNBC Markets",
       "url": "https://www.cnbc.com/2026/12/21/sothebys-christies-post-record-2026-sales-as-collectibles-surge.html",
@@ -203,28 +276,10 @@
       ]
     },
     {
-      "title": "Capital One to buy Cars.com for about $993 million",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-      "published": "2026-12-21T16:36:03Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
       "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
       "source": "CNBC Markets",
       "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
       "published": "2026-12-21T16:02:38Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-      "published": "2026-12-21T15:53:48Z",
       "tags": [
         "wire"
       ]
@@ -309,60 +364,6 @@
       "published": "2026-12-21T11:12:27Z",
       "tags": [
         "wire"
-      ]
-    },
-    {
-      "title": "Higher yields are only half the story. Why bond pros see more upside in 2027",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
-      "published": "2026-12-21T10:29:41Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Market radar: The three market risks that aren't taking a Christmas break",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/market-radar-the-three-market-risks-that-aren-t-taking-a-christmas-break/",
-      "published": "2026-12-21T10:05:20Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "investingLive Asia-Pacific market news: Asian stocks rallied",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asian-stocks-rallied/",
-      "published": "2026-12-21T04:34:43Z",
-      "tags": [
-        "equities"
-      ]
-    },
-    {
-      "title": "Australian credit growth hits 8% despite five RBA hikes, as business lending surges",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/australian-credit-growth-hits-8-despite-five-rba-hikes-as-business-lending-surges/",
-      "published": "2026-12-21T00:41:59Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "SpaceX aborts Starship test flight due to fuel leak",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-      "published": "2026-12-20T22:39:30Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "US PCE preview: core inflation near a peak or still climbing, as Fed hike path is tested",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/",
-      "published": "2026-12-20T22:11:05Z",
-      "tags": [
-        "macro"
       ]
     }
   ]
