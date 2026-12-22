@@ -1,13 +1,140 @@
 {
-  "generated_at": "2026-12-22T02:32:57.017943Z",
+  "generated_at": "2026-12-22T09:50:55.212477Z",
   "mode": "live",
   "errors": [],
   "items": [
     {
-      "title": "Nike ends lifetime deal with Kevin Durant",
+      "title": "Chip stocks fall after House passes bill tightening AI export controls",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+      "published": "2026-12-22T09:26:33Z",
+      "tags": [
+        "equities"
+      ]
+    },
+    {
+      "title": "Inside the Nordics\u2019 \u2018total defense\u2019 model, as the rest of the world takes notice",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
+      "published": "2026-12-22T09:23:27Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+      "published": "2026-12-22T08:42:47Z",
+      "tags": [
+        "macro"
+      ]
+    },
+    {
+      "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+      "published": "2026-12-22T08:03:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "UK Q3 GDP revised lower but services resilience keeps growth on track",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/uk-q3-gdp-revised-lower-but-services-resilience-keeps-growth-on-track/",
+      "published": "2026-12-22T07:00:10Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Intel eyes a major breakthrough in China's AI chip market as Nvidia stumbles",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/intel-eyes-a-major-breakthrough-in-china-s-ai-chip-market-as-nvidia-stumbles/",
+      "published": "2026-12-22T06:46:22Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Ni\u00f1o",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+      "published": "2026-12-22T05:53:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "published": "2026-12-22T05:35:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "UK GDP the only item on the menu today as European markets wind down for Christmas",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/uk-gdp-the-only-item-on-the-menu-today-as-european-markets-wind-down-for-christmas/",
+      "published": "2026-12-22T05:08:28Z",
+      "tags": [
+        "fx",
+        "equities"
+      ]
+    },
+    {
+      "title": "investingLive Asia-Pacific market news: Korean chip shares slide",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-korean-chip-shares-slide/",
+      "published": "2026-12-22T04:32:24Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+      "published": "2026-12-22T04:04:18Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
       "source": "CNBC Markets",
       "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
-      "published": "2026-12-22T02:30:43Z",
+      "published": "2026-12-22T03:10:35Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+      "published": "2026-12-22T02:53:49Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "published": "2026-12-22T02:48:32Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "South Korea lifts 2027 growth forecast to 3.9% on AI chip boom, targets inequality",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/south-korea-lifts-2027-growth-forecast-to-3-9-on-ai-chip-boom-targets-inequality/",
+      "published": "2026-12-22T02:08:02Z",
       "tags": [
         "wire"
       ]
@@ -17,15 +144,6 @@
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
       "published": "2026-12-22T01:35:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Ni\u00f1o",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-      "published": "2026-12-22T01:14:14Z",
       "tags": [
         "wire"
       ]
@@ -53,24 +171,6 @@
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
       "published": "2026-12-21T23:45:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
-      "published": "2026-12-21T23:37:11Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "published": "2026-12-21T23:35:00Z",
       "tags": [
         "wire"
       ]
@@ -176,15 +276,6 @@
       ]
     },
     {
-      "title": "Capital One to buy Cars.com for about $993 million",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-      "published": "2026-12-21T21:05:55Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
       "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
       "source": "CNBC Markets",
       "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
@@ -239,15 +330,6 @@
       ]
     },
     {
-      "title": "How wealthy investors use stock market volatility to save on taxes",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
-      "published": "2026-12-21T19:09:18Z",
-      "tags": [
-        "equities"
-      ]
-    },
-    {
       "title": "Timoth\u00e9e Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
       "source": "CNBC Markets",
       "url": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
@@ -280,88 +362,6 @@
       "source": "CNBC Markets",
       "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
       "published": "2026-12-21T16:02:38Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
-      "published": "2026-12-21T15:16:25Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
-      "published": "2026-12-21T15:09:00Z",
-      "tags": [
-        "equities"
-      ]
-    },
-    {
-      "title": "OpenAI's Skydive is sparking a re-think on AI demand",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/openai-s-skydive-is-sparking-a-re-think-on-ai-demand/",
-      "published": "2026-12-21T14:44:25Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
-      "published": "2026-12-21T14:37:49Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Job seekers are tired of hearing your bad advice: It\u2019s \u2018oblivious to the realities of the current market\u2019",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/make-it/2026/12/21/job-search-advice-job-seekers-are-tired-of-hiring.html",
-      "published": "2026-12-21T14:15:01Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Duke signs jersey patch deal with AI startup Serval",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/21/duke-signs-jersey-patch-deal-with-ai-startup-serval-.html",
-      "published": "2026-12-21T14:00:02Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
-      "published": "2026-12-21T13:15:01Z",
-      "tags": [
-        "equities"
-      ]
-    },
-    {
-      "title": "investingLive European session wrap: Stocks build on rebound as dollar slips to start Christmas week",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/investinglive-european-session-wrap-stocks-build-on-rebound-as-dollar-slips-to-start-christmas-week/",
-      "published": "2026-12-21T13:13:17Z",
-      "tags": [
-        "fx",
-        "equities"
-      ]
-    },
-    {
-      "title": "UK retail sales slide in December as Christmas cheer fades for retailers",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/uk-retail-sales-slide-in-december-as-christmas-cheer-fades-for-retailers/",
-      "published": "2026-12-21T11:12:27Z",
       "tags": [
         "wire"
       ]
