@@ -1,59 +1,112 @@
 {
-  "generated_at": "2026-12-29T14:48:50.928102Z",
+  "generated_at": "2026-12-29T21:44:22.748867Z",
   "mode": "live",
   "errors": [],
   "items": [
     {
+      "title": "What Trump\u2019s Cuba strike could mean for China\u2019s Taiwan plans",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+      "published": "2026-12-29T21:31:47Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Dow and S&P 500 see their first \u2018death crosses\u2019 since April 2025",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+      "published": "2026-12-29T21:12:00Z",
+      "tags": [
+        "equities"
+      ]
+    },
+    {
+      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "published": "2026-12-29T21:08:46Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Gifting $19,000 tax-free sounds simple \u2014 until family expectations and strings attached get in the way",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+      "published": "2026-12-29T19:33:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "What new memory price forecasts mean for Micron \u2014 plus, Starbucks experiments",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
+      "published": "2026-12-29T19:27:36Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+      "published": "2026-12-29T19:01:43Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+      "published": "2026-12-29T19:00:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Net-zero economy? GDP could show no growth at the end of 2026 \u2014 but don\u2019t be fooled.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+      "published": "2026-12-29T18:43:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "The Saver\u2019s Match starts in 2027. Here's who can get up to $1,000 for retirement",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
+      "published": "2026-12-29T18:28:32Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "What if there\u2019s no \u2018Santa Claus rally\u2019 again this year? Why investors shouldn\u2019t panic about 2027.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
+      "published": "2026-12-29T18:05:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
       "title": "Blackstone\u2019s new real estate co-chief explains how to make data centers a safe bet",
       "source": "CNBC Markets",
       "url": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
-      "published": "2026-12-29T14:48:03Z",
+      "published": "2026-12-29T17:56:37Z",
       "tags": [
         "wire"
       ]
     },
     {
-      "title": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-      "published": "2026-12-29T14:45:52Z",
-      "tags": [
-        "macro"
-      ]
-    },
-    {
-      "title": "My brother left 70% of his estate to his favorite charities. Can I challenge these beneficiary designations?",
+      "title": "Want to work less but not ready to retire? Here\u2019s how to make the shift.",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-      "published": "2026-12-29T14:45:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "These are the surprising, affordable places with strong job markets that young families are moving to as living costs climb",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d?mod=mw_rss_topstories",
-      "published": "2026-12-29T14:44:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Gold could bottom well before the Fed stops raising rates \u2014 if it hasn\u2019t already",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/gold-could-bottom-well-before-the-fed-stops-raising-rates-if-it-hasnt-already-b78d6126?mod=mw_rss_topstories",
-      "published": "2026-12-29T14:41:00Z",
-      "tags": [
-        "macro",
-        "commodities"
-      ]
-    },
-    {
-      "title": "Moneymaxxing in the new year",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/moneymaxxing-in-the-new-year-a148260e?mod=mw_rss_topstories",
-      "published": "2026-12-29T14:30:00Z",
+      "url": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
+      "published": "2026-12-29T17:52:00Z",
       "tags": [
         "wire"
       ]
@@ -62,18 +115,81 @@
       "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "published": "2026-12-29T14:30:00Z",
+      "published": "2026-12-29T17:30:00Z",
       "tags": [
         "wire"
       ]
     },
     {
-      "title": "Our top 10 things to watch in the stock market Tuesday",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/investingclub/2026/12/29/our-top-10-things-to-watch-in-the-stock-market-tuesday.html",
-      "published": "2026-12-29T14:16:41Z",
+      "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
+      "published": "2026-12-29T17:26:00Z",
       "tags": [
         "equities"
+      ]
+    },
+    {
+      "title": "\u2018The house feels hostile as we age\u2019: We spent $35,000 making our \u2018forever\u2019 home safe for our retirement",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+      "published": "2026-12-29T17:04:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html",
+      "published": "2026-12-29T16:56:12Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Amazon shares are doing something unusual",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
+      "published": "2026-12-29T16:55:33Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Should I start tax-loss harvesting and sell my mutual funds by Dec. 31? My financial adviser says yes.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+      "published": "2026-12-29T16:35:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins \u2014 what\u2019s next?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+      "published": "2026-12-29T16:12:00Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
+      "published": "2026-12-29T14:51:07Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Case Schiller home price index +0.2% vs 0.1% estimate. YoY 2.4% vs 2.6% last month.",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/case-schiller-home-price-index-0-2-vs-0-1-estimate-yoy-2-4-vs-2-6-last-month/",
+      "published": "2026-12-29T14:27:30Z",
+      "tags": [
+        "wire"
       ]
     },
     {
@@ -90,15 +206,6 @@
       "source": "CNBC Markets",
       "url": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
       "published": "2026-12-29T14:03:05Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Here\u2019s how to get your spark back at work in the new year",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories",
-      "published": "2026-12-29T13:38:00Z",
       "tags": [
         "wire"
       ]
@@ -122,46 +229,10 @@
       ]
     },
     {
-      "title": "I\u2019m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088?mod=mw_rss_topstories",
-      "published": "2026-12-29T13:11:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
       "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
       "source": "CNBC Markets",
       "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
       "published": "2026-12-29T13:00:11Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "How weak U.S. Treasury auctions are leading global bond markets lower",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories",
-      "published": "2026-12-29T12:36:00Z",
-      "tags": [
-        "macro"
-      ]
-    },
-    {
-      "title": "OpenAI may lead the next big wave of IPOs after a historic 2026 on Wall Street",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/openai-may-lead-the-next-big-wave-of-ipos-after-a-historic-2026-on-wall-street-f078a2d0?mod=mw_rss_topstories",
-      "published": "2026-12-29T12:30:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "published": "2026-12-29T12:30:00Z",
       "tags": [
         "wire"
       ]
@@ -291,78 +362,6 @@
       "published": "2026-12-28T15:37:16Z",
       "tags": [
         "macro"
-      ]
-    },
-    {
-      "title": "Here's when it may make sense to reduce your 401(k) contributions",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html",
-      "published": "2026-12-28T15:15:10Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Trump: Strikes were a complete success on Cuba",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/trump-strikes-were-a-complete-success-on-cuba/",
-      "published": "2026-12-28T15:05:48Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Trump says there \"could be more\" strikes against Cuba",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/trump-says-there-could-be-more-strikes-against-cuba/",
-      "published": "2026-12-28T14:35:41Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-      "published": "2026-12-28T14:33:25Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Trump says he will let export control bill become law without his signature",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-      "published": "2026-12-28T14:21:13Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "US advanced good trade balance -162.7B vs -147.2B estimate",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/us-advanced-good-trade-balance-162-7b-vs-147-2b-estimate/",
-      "published": "2026-12-28T13:32:10Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
-      "published": "2026-12-28T13:00:41Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Op-ed: The hidden economic cost of the U.S. measles resurgence",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/28/the-hidden-economic-cost-of-the-us-measles-resurgence-op-ed.html",
-      "published": "2026-12-28T11:00:01Z",
-      "tags": [
-        "wire"
       ]
     }
   ]
