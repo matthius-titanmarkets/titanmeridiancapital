@@ -1,13 +1,41 @@
 {
-  "generated_at": "2027-01-01T21:57:30.378701Z",
+  "generated_at": "2027-01-02T02:29:49.883432Z",
   "mode": "live",
   "errors": [],
   "items": [
     {
-      "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+      "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "published": "2027-01-02T02:26:00Z",
+      "tags": [
+        "commodities",
+        "crypto"
+      ]
+    },
+    {
+      "title": "Trump says the U.S. has launched airstrikes against Iran",
       "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
-      "published": "2027-01-01T21:01:48Z",
+      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "published": "2027-01-02T01:47:44Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "US and Israel launch fresh strikes on Iran, reportedly target Supreme Leader Khamenei",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/us-and-israel-launch-fresh-strikes-on-iran-reportedly-target-supreme-leader-khamenei/",
+      "published": "2027-01-02T00:17:06Z",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "title": "Trump expected to authorize more strikes on Iran - report",
+      "source": "ForexLive",
+      "url": "https://investinglive.com/news/trump-expected-to-authorize-more-strikes-on-iran-report/",
+      "published": "2027-01-01T22:36:56Z",
       "tags": [
         "wire"
       ]
@@ -98,24 +126,6 @@
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
       "published": "2027-01-01T16:00:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "published": "2027-01-01T15:45:00Z",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
-      "published": "2027-01-01T08:05:30Z",
       "tags": [
         "wire"
       ]
@@ -354,17 +364,6 @@
       "published": "2026-12-30T23:13:14Z",
       "tags": [
         "wire"
-      ]
-    },
-    {
-      "title": "investingLive Americas FX news wrap 30 Dec: It's a Wrap: Hawkish Fed minutes add to stock market woes",
-      "source": "ForexLive",
-      "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/",
-      "published": "2026-12-30T21:21:47Z",
-      "tags": [
-        "macro",
-        "fx",
-        "equities"
       ]
     }
   ]
